@@ -28,6 +28,10 @@ _Avoid_: Semantic color, alert color
 A single reusable interface element with a documented anatomy, states and usage rules.
 _Avoid_: Widget, control
 
+**Cell**:
+A bordered area of the page that shares its ruled lines with its neighbors, holding one piece of content.
+_Avoid_: Card, panel, tile
+
 **Section**:
 A full-width part of a page built from components, such as a hero or a call to action.
 _Avoid_: Block, marketing component, layout
