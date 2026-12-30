@@ -1,0 +1,33 @@
+@font-face{font-family:Geist;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Inter;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Hanken;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2);font-weight:100 900}
+/* one OpenMono per sans, sized to match its x-height (OpenMono research) */
+@font-face{font-family:OMg;src:url(https://cdn.jsdelivr.net/npm/@fontsource/openmono/files/openmono-latin-400-normal.woff2);size-adjust:98.11%}
+@font-face{font-family:OMi;src:url(https://cdn.jsdelivr.net/npm/@fontsource/openmono/files/openmono-latin-400-normal.woff2);size-adjust:95.26%}
+@font-face{font-family:OMh;src:url(https://cdn.jsdelivr.net/npm/@fontsource/openmono/files/openmono-latin-400-normal.woff2);size-adjust:105.48%}
+:root{--sans:Geist;--mono:OMg;color-scheme:light;--bg:#fff;--panel:#f6f6f6;--fg:#161616;--mut:#5c5c5c;--line:#dcdcdc;--ctl:#8a8a8a;--off:#b4b4b4;--inv:#fff;--info:#1f5eff;--ok:#1a7f37;--warn:#8a5a00;--bad:#c62828;--ac:#1f5eff}
+[data-sans=inter]{--sans:Inter;--mono:OMi}[data-sans=hanken]{--sans:Hanken;--mono:OMh}
+[data-accent=violet]{--ac:#7437e8}[data-accent=teal]{--ac:#00786c}[data-accent=orange]{--ac:#c24a00}
+[data-theme=dark]{color-scheme:dark;--bg:#111;--panel:#1b1b1b;--fg:#f0f0f0;--mut:#a3a3a3;--line:#333;--ctl:#777;--off:#575757;--inv:#111;--info:#7aa2ff;--ok:#56c271;--warn:#e0a83a;--bad:#ff8078;--ac:#7aa2ff}
+[data-theme=dark][data-accent=violet]{--ac:#b094ff}[data-theme=dark][data-accent=teal]{--ac:#35c7b5}[data-theme=dark][data-accent=orange]{--ac:#ff9147}
+*{box-sizing:border-box;margin:0}body{font:16px/1.55 var(--sans),sans-serif;color:var(--fg);background:var(--bg);padding-bottom:90px;-webkit-font-smoothing:antialiased}
+h1,h2{text-wrap:balance}h2{font-size:1rem;font-weight:600;line-height:1.35}ul{list-style:none;padding:0}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}nav a{text-decoration:none}
+button,input,select{font:inherit;color:inherit}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.mono,.lab,time,code{font-family:var(--mono),monospace;font-size:.8125rem}.mono,.lab,time{color:var(--mut)}.lab{margin-bottom:12px}
+code{background:var(--panel);padding:2px 5px;border-radius:min(var(--r),6px)}
+.logo{font:500 24px/1 Didot,"Bodoni 72",serif;text-decoration:none;display:inline-flex;align-items:center}.logo i{width:1px;height:26px;background:currentColor;transform:rotate(24deg);margin:0 1px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{height:var(--h);padding:0 var(--px);border:1px solid var(--ctl);border-radius:var(--r);background:transparent;font-size:var(--fs);font-weight:500;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--panel)}.btn.pri{background:var(--fg);color:var(--inv);border-color:var(--fg)}.btn.pri:hover{opacity:.85}.btn.quiet{border-color:transparent}.btn:disabled{color:var(--off);border-color:var(--line);cursor:not-allowed}
+:focus-visible,.focus{outline:2px solid var(--ac);outline-offset:2px}
+.avail{display:inline-flex;gap:8px;align-items:center;font-size:.875rem;color:var(--mut)}.avail i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.tag{font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:1px 9px;color:var(--mut);white-space:nowrap}.C .tag{border-radius:0}
+.mg{display:block;width:100%;height:auto}.mg .t{font:11.5px var(--mono),monospace;fill:var(--mut)}.mg .big{font:600 30px var(--sans),sans-serif;fill:var(--fg)}.mg .ink{fill:var(--fg)}.mg .off{fill:var(--off)}.mg .ac{fill:var(--ac)}.mg .ln{stroke:var(--ctl);fill:none}
+.strip{display:flex;gap:2px;flex-wrap:wrap;margin:14px 0}.strip i{width:3px;height:16px;background:var(--fg)}.strip i.ac{background:var(--ac)}
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-bottom:16px}.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:6px 0;margin-bottom:-1px;cursor:pointer;color:var(--mut);font-size:var(--fs)}.tabs [aria-selected=true]{color:var(--fg);border-color:var(--ac);font-weight:500}
+.field{display:block;font-size:.875rem;font-weight:500;margin-bottom:16px}.field input{display:block;width:100%;height:var(--h);margin-top:6px;padding:0 12px;border:1px solid var(--ctl);border-radius:min(var(--r),12px);background:var(--bg);font-weight:400;font-size:var(--fs)}.search{margin:0}.search input{margin:0}.err input{border-color:var(--bad)}.msg{display:flex;gap:6px;align-items:center;color:var(--bad);font-weight:400;margin-top:6px}
+.ck{display:inline-flex;gap:8px;align-items:center;margin-right:12px;font-size:.9375rem}.ck input{accent-color:var(--ac);width:16px;height:16px}
+.ic{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--c,var(--bad));color:var(--bg);font:600 12px/1 var(--sans),sans-serif}
+.note{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--c);border-radius:min(var(--r),12px);margin-bottom:8px;font-size:.9375rem}.note .ic{margin-top:2px}.info{--c:var(--info)}.ok{--c:var(--ok)}.warn{--c:var(--warn)}.bad{--c:var(--bad)}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px}.ctl .row+.row{margin-top:16px}.ctl .wide{grid-column:1/-1}.ctl h2{font-size:1.75rem;margin-bottom:12px;letter-spacing:-.02em}.prose{max-width:66ch}
+#bar{position:fixed;z-index:9;bottom:14px;left:50%;translate:-50%;display:flex;gap:10px;align-items:center;max-width:calc(100vw - 16px);overflow-x:auto;padding:8px 14px;border-radius:99px;background:#ffe45c;color:#111;font:13px system-ui;box-shadow:0 4px 18px #0005;white-space:nowrap;color-scheme:light}#bar button{border:0;background:#111;color:#fff;border-radius:99px;width:28px;height:28px;cursor:pointer;flex:none}#bar label{display:flex;gap:4px;align-items:center}#bar select{border:1px solid #0004;border-radius:6px;background:#fff;color:#111;font:inherit}
