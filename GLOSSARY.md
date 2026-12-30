@@ -17,7 +17,7 @@ The set of token values for one color mode at one contrast level: light, dark, a
 _Avoid_: Skin, palette, mode
 
 **Accent**:
-The single non-status hue, spent in small doses on micrographics, the current selection and focus.
+The single brand hue, blue, spent in small doses on micrographics, the current selection and focus; it is also the information Status Color.
 _Avoid_: Brand color, primary color
 
 **Status Color**:
