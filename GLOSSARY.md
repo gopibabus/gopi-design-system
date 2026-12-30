@@ -21,7 +21,7 @@ The single brand hue, blue, spent in small doses on micrographics, the current s
 _Avoid_: Brand color, primary color
 
 **Status Color**:
-A hue that only ever says success, danger, attention or information, always together with an icon or text.
+A hue that says success, danger, attention or information, always together with an icon or text. Only the information hue has a second job, as the Accent.
 _Avoid_: Semantic color, alert color
 
 **Component**:
